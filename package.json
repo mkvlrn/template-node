@@ -25,9 +25,9 @@
     "@mkvlrn/config": "0.11.3",
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
-    "lefthook": "2.2.4",
+    "lefthook": "2.3.1",
     "typescript": "7.0.2",
-    "vite-plus": "1.8.0"
+    "vite-plus": "1.9.0"
   },
   "devEngines": {
     "packageManager": {
