@@ -33,6 +33,7 @@ describe("calculator success", () => {
       expect.hasAssertions();
 
       const result = calculator.calculate(expression);
+
       expect(result).toBe(expected);
     },
   );

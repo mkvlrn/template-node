@@ -8,6 +8,7 @@ vi.setConfig({
 describe("main function", () => {
   it("should output the calculation result", () => {
     expect.hasAssertions();
+
     const logSpy = vi.spyOn(console, "info").mockReturnValue(undefined);
 
     main(["node", "src/main.ts", "2 + 2"]);
@@ -19,6 +20,7 @@ describe("main function", () => {
 
   it("should output an error for an invalid expression", () => {
     expect.hasAssertions();
+
     const errorSpy = vi.spyOn(console, "info").mockReturnValue(undefined);
 
     main(["node", "src/main.ts", "2 +"]);
